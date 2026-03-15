@@ -123,12 +123,15 @@ export function Hero() {
           transition={{ duration: 0.8, delay: 0.4 }}
         >
           <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
-            <Button size="lg" className="w-full sm:w-auto rounded-full h-12 px-8 bg-gradient-to-r from-primary to-purple-600 hover:from-primary/90 hover:to-purple-600/90 text-white shadow-[0_0_20px_rgba(168,85,247,0.4)] hover:shadow-[0_0_30px_rgba(168,85,247,0.6)] transition-all border-0">
+            <Button size="lg" className="w-full sm:w-auto rounded-full h-12 px-8 bg-gradient-to-r from-primary to-purple-600 hover:from-primary/90 hover:to-purple-600/90 text-white shadow-[0_0_20px_rgba(168,85,247,0.4)] hover:shadow-[0_0_30px_rgba(168,85,247,0.6)] transition-all border-0" onClick={() => {
+              const element = document.getElementById("projects")
+              element?.scrollIntoView({ behavior: "smooth" })
+            }}>
               View Projects <ArrowRight className="ml-2 h-4 w-4" />
             </Button>
           </motion.div>
           <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
-            <Button variant="outline" size="lg" className="w-full sm:w-auto rounded-full h-12 px-8 border-border hover:bg-white/5 backdrop-blur-sm text-foreground">
+            <Button variant="outline" size="lg" className="w-full sm:w-auto rounded-full h-12 px-8 border-border hover:bg-white/5 backdrop-blur-sm text-foreground" onClick={() => window.open("/Mrinal_Anand_Resume.pdf", "_blank")}>
               <Download className="mr-2 h-4 w-4" /> Download Resume
             </Button>
           </motion.div>
