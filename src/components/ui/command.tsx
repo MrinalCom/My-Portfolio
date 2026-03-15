@@ -60,7 +60,9 @@ function CommandDialog({
         )}
         showCloseButton={showCloseButton}
       >
-        {children}
+        <Command className="[&_[data-slot=command-input-wrapper]]:border-b border-border [&_[data-slot=command-input]]:h-12 bg-card text-card-foreground">
+          {children}
+        </Command>
       </DialogContent>
     </Dialog>
   )
